@@ -12,6 +12,8 @@ The application follows a **client-server architecture** with:
 
 
 ## 
+
+
 Core Functionality
 ### How It Works:
 1. **User Input**: Users enter a descriptive prompt (e.g., "movie for a family night", "scary horror movie", "romantic comedy")
